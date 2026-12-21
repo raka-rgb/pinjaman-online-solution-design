@@ -1,6 +1,6 @@
 # 4. Detail *Screen Behavior*
 
-## S1 Login
+## 4.1. S1 Login
 
 ![S1 Login](../screens/S1-login.png)
 
@@ -8,7 +8,7 @@
 - Tombol biometrik hanya muncul kalau HP mendukung dan user sudah pernah login di HP itu.
 - Belum punya akun: ke S2.
 
-## S2 Registrasi
+## 4.2. S2 Registrasi
 
 ![S2 Registrasi](../screens/S2-registrasi.png)
 
@@ -16,7 +16,7 @@
 - Tombol Lanjut aktif setelah semua terisi benar.
 - Kalau email atau nomor telepon sudah terdaftar, muncul ajakan login.
 
-## S3 Upload foto dan KTP
+## 4.3. S3 Upload foto dan KTP
 
 ![S3 Upload foto dan KTP](../screens/S3-upload-foto-dan-ktp.png)
 
@@ -24,7 +24,7 @@
 - Kalau foto buram, user bisa mengulang.
 - Setelah berhasil, kembali ke S1.
 
-## S4 Beranda
+## 4.4. S4 Beranda
 
 ![S4 Beranda](../screens/S4-beranda.png)
 
@@ -32,7 +32,7 @@
 - Masih diproses: tampil kartu status, ketuk untuk ke S7.
 - Belum lunas: tampil sisa utang, tagihan bulan ini, dan jatuh tempo. Ketuk untuk ke S8. Tombol Ajukan pinjaman tidak tampil.
 
-## S5 Ajukan pinjaman
+## 4.5. S5 Ajukan pinjaman
 
 ![S5 Ajukan pinjaman](../screens/S5-ajukan-pinjaman.png)
 
@@ -40,14 +40,14 @@
 - Pilih tenor 1 sampai 12 bulan dari dropdown. Tiap pilihan menampilkan cicilan per bulannya.
 - Cicilan per bulan langsung terhitung saat nominal atau tenor diubah.
 
-## S6 Konfirmasi
+## 4.6. S6 Konfirmasi
 
 ![S6 Konfirmasi](../screens/S6-konfirmasi.png)
 
 - Tampil nominal, tenor, cicilan per bulan, dan total bayar.
 - Tombol Kirim aktif setelah user menyetujui syarat pinjaman. Setelah ditekan, tombol mati supaya tidak terkirim dua kali.
 
-## S7 Status pengajuan
+## 4.7. S7 Status pengajuan
 
 ![S7 Status pengajuan](../screens/S7-status-pengajuan.png)
 
@@ -55,7 +55,7 @@
 - Diterima: tampil tombol ke S8.
 - Ditolak: tampil pesan penolakan dan tombol kembali ke Beranda.
 
-## S8 Detail tagihan
+## 4.8. S8 Detail tagihan
 
 ![S8 Detail tagihan](../screens/S8-detail-tagihan.png)
 
