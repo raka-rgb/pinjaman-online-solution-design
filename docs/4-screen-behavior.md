@@ -45,7 +45,7 @@
 ![Screen 6 (S6) - Konfirmasi](../screens/S6-konfirmasi.png)
 
 - Tampil nominal, tenor, cicilan per bulan, dan total bayar.
-- Tombol Kirim aktif setelah user menyetujui syarat pinjaman. Setelah ditekan, tombol mati supaya tidak terkirim dua kali.
+- Tombol Kirim aktif setelah user menyetujui syarat & ketentuan pinjaman. Setelah ditekan, tombol mati supaya tidak terkirim dua kali.
 
 ## 4.7. Screen 7 (S7) - Status pengajuan
 
