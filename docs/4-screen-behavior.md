@@ -14,7 +14,7 @@
 
 - Isi nama, NIK, tanggal lahir, alamat, email, nomor telepon, dan kata sandi.
 - Tombol Lanjut aktif setelah semua terisi benar.
-- Kalau email atau nomor telepon sudah terdaftar, muncul ajakan login.
+- Kalau NIK, email, atau nomor telepon sudah terdaftar, muncul ajakan login.
 
 ## 4.3. Screen 3 (S3) - Upload foto dan KTP
 
