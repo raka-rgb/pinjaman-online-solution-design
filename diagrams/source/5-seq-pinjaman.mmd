@@ -16,6 +16,8 @@ sequenceDiagram
     N-->>U: Pinjaman diterima
   else Ditolak
     B->>B: Status REJECTED
+    B->>N: Kirim notifikasi
+    N-->>U: Pinjaman ditolak
   end
   A->>B: GET /loans/{id}
   B-->>A: Status terbaru

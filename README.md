@@ -74,7 +74,20 @@ Satu user hanya bisa punya satu pinjaman berstatus `PROCESSING` atau `ACTIVE`. A
 
 ***Gambar 6. Flowchart*** **Pengecekan Pinjaman**
 
-### 3.3. Contoh *Request* dan *Response*
+### 3.3. *Request* dan *Response*
+
+| Endpoint | Request | Response | Error |
+| --- | --- | --- | --- |
+| `POST /register` | `full_name`, `nik`, `birth_date`, `address`, `email`, `phone`, `password`, file foto, file KTP | `id` | 409 `ALREADY_REGISTERED` |
+| `POST /login` | `email`, `password` | `access_token`, `refresh_token` | 401 `INVALID_LOGIN` |
+| `POST /token/refresh` | `refresh_token` | `access_token`, `refresh_token` | 401 `TOKEN_EXPIRED` |
+| `GET /home` | - | `full_name`, `email`, `phone`, `interest_rate`, `loan`, `remaining_amount`, `installments` | - |
+| `POST /loans` | `amount`, `tenor_month` | `id`, `status` | 409 `ACTIVE_LOAN_EXISTS`, 422 `LIMIT_EXCEEDED` |
+| `GET /loans/{id}` | - | `amount`, `tenor_month`, `total_amount`, `status`, `created_at`, `decided_at`, `remaining_amount`, `installments` | 404 `LOAN_NOT_FOUND` |
+
+Tiga endpoint terakhir membutuhkan `access_token`. Di `/home`, `loan` kosong kalau tidak ada pinjaman yang berjalan.
+
+Contoh pengajuan pinjaman:
 
 ```http
 POST /loans
