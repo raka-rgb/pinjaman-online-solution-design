@@ -2,7 +2,7 @@
 
 ## S1 Login
 
-<!-- FIGMA:S1 -->
+![S1 Login](../screens/S1-login.png)
 
 - Isi email dan kata sandi. Kalau salah, muncul "Email atau kata sandi salah".
 - Tombol biometrik hanya muncul kalau HP mendukung dan user sudah pernah login di HP itu.
@@ -10,7 +10,7 @@
 
 ## S2 Registrasi
 
-<!-- FIGMA:S2 -->
+![S2 Registrasi](../screens/S2-registrasi.png)
 
 - Isi nama, NIK, tanggal lahir, alamat, email, nomor telepon, dan kata sandi.
 - Tombol Lanjut aktif setelah semua terisi benar.
@@ -18,7 +18,7 @@
 
 ## S3 Upload foto dan KTP
 
-<!-- FIGMA:S3 -->
+![S3 Upload foto dan KTP](../screens/S3-upload-foto-dan-ktp.png)
 
 - User mengambil foto diri dan foto KTP lewat kamera, lalu melihat hasilnya sebelum dikirim.
 - Kalau foto buram, user bisa mengulang.
@@ -26,7 +26,7 @@
 
 ## S4 Beranda
 
-<!-- FIGMA:S4 -->
+![S4 Beranda](../screens/S4-beranda.png)
 
 - Belum ada pinjaman: tampil tombol Ajukan pinjaman.
 - Masih diproses: tampil kartu status, ketuk untuk ke S7.
@@ -34,7 +34,7 @@
 
 ## S5 Ajukan pinjaman
 
-<!-- FIGMA:S5 -->
+![S5 Ajukan pinjaman](../screens/S5-ajukan-pinjaman.png)
 
 - Pilih nominal, maksimal Rp12.000.000. Kalau lebih, muncul pesan di bawah kolom dan tombol Lanjut mati.
 - Pilih tenor 1 sampai 12 bulan.
@@ -42,14 +42,14 @@
 
 ## S6 Konfirmasi
 
-<!-- FIGMA:S6 -->
+![S6 Konfirmasi](../screens/S6-konfirmasi.png)
 
 - Tampil nominal, tenor, cicilan per bulan, dan total bayar.
 - Tombol Kirim aktif setelah user menyetujui syarat pinjaman. Setelah ditekan, tombol mati supaya tidak terkirim dua kali.
 
 ## S7 Status pengajuan
 
-<!-- FIGMA:S7 -->
+![S7 Status pengajuan](../screens/S7-status-pengajuan.png)
 
 - Diproses: tampil info bahwa pengajuan sedang diperiksa. User boleh menutup aplikasi.
 - Diterima: tampil tombol ke S8.
@@ -57,7 +57,7 @@
 
 ## S8 Detail tagihan
 
-<!-- FIGMA:S8 -->
+![S8 Detail tagihan](../screens/S8-detail-tagihan.png)
 
 - Tampil sisa utang dan daftar cicilan per bulan dengan status belum dibayar atau lunas.
 - Kalau semua cicilan lunas, user bisa mengajukan pinjaman lagi dari Beranda.
