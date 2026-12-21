@@ -5,7 +5,7 @@
 | POST | `/register` | Simpan data diri, foto, dan KTP | S2, S3 |
 | POST | `/login` | Login dengan kata sandi | S1 |
 | POST | `/token/refresh` | Login dengan biometrik | S1 |
-| GET | `/home` | Sisa utang, tagihan bulan ini, dan bunga | S4 |
+| GET | `/home` | Utang, tagihan, dan bunga | S4 |
 | POST | `/loans` | Ajukan pinjaman | S6 |
 | GET | `/loans/{id}` | Status pinjaman dan daftar cicilan | S7, S8 |
 
