@@ -28,7 +28,7 @@
 
 ![S4 Beranda](../screens/S4-beranda.png)
 
-- Belum ada pinjaman: tampil tombol Ajukan pinjaman.
+- Belum ada pinjaman: tampil tombol Ajukan pinjaman dan contoh cicilan. Ketuk salah satu contoh untuk mengisi form di S5.
 - Masih diproses: tampil kartu status, ketuk untuk ke S7.
 - Belum lunas: tampil sisa utang, tagihan bulan ini, dan jatuh tempo. Ketuk untuk ke S8. Tombol Ajukan pinjaman tidak tampil.
 
@@ -37,7 +37,7 @@
 ![S5 Ajukan pinjaman](../screens/S5-ajukan-pinjaman.png)
 
 - Pilih nominal, maksimal Rp12.000.000. Kalau lebih, muncul pesan di bawah kolom dan tombol Lanjut mati.
-- Pilih tenor 1 sampai 12 bulan.
+- Pilih tenor 1 sampai 12 bulan dari dropdown. Tiap pilihan menampilkan cicilan per bulannya.
 - Cicilan per bulan langsung terhitung saat nominal atau tenor diubah.
 
 ## S6 Konfirmasi
