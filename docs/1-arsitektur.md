@@ -2,7 +2,7 @@
 
 ![Arsitektur aplikasi](../diagrams/1-arsitektur.png)
 
-Aplikasi mobile berkomunikasi dengan backend lewat API gateway. Backend dibagi tiga modul:
+Aplikasi mobile berkomunikasi dengan backend melalui API gateway. Backend dibagi menjadi 3 modul:
 
 - User untuk registrasi dan login
 - Loan untuk pinjaman dan cicilan

@@ -1,4 +1,4 @@
-# 4. Detail screen behavior
+# 4. Detail *Screen Behavior*
 
 ## S1 Login
 

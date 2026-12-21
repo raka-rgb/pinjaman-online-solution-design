@@ -17,13 +17,13 @@ Biometrik dicocokkan oleh HP, jadi data sidik jari atau wajah tidak dikirim ke s
 
 ## 3.2. Pengajuan pinjaman
 
+Satu user hanya bisa punya satu pinjaman berstatus `PROCESSING` atau `ACTIVE`. Aturan ini dicek di backend dan dikunci dengan unique index di database.
+
 ![Sequence pengajuan pinjaman](../diagrams/5-seq-pinjaman.png)
 
 ![Flowchart pengecekan pinjaman](../diagrams/6-flow-pinjaman.png)
 
-Satu user hanya bisa punya satu pinjaman berstatus `PROCESSING` atau `ACTIVE`. Aturan ini dicek di backend dan dikunci dengan unique index di database.
-
-## 3.3. Contoh request dan response
+## 3.3. Contoh *Request* dan *Response*
 
 ```http
 POST /loans
