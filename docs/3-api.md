@@ -1,0 +1,50 @@
+# 3. Detail design API
+
+| Method | Endpoint | Fungsi | Layar |
+| --- | --- | --- | --- |
+| POST | `/register` | Simpan data diri, foto, dan KTP | S2, S3 |
+| POST | `/login` | Login dengan kata sandi | S1 |
+| POST | `/token/refresh` | Login dengan biometrik | S1 |
+| GET | `/home` | Sisa utang dan tagihan bulan ini | S4 |
+| POST | `/loans` | Ajukan pinjaman | S6 |
+| GET | `/loans/{id}` | Status pinjaman dan daftar cicilan | S7, S8 |
+
+## Registrasi dan login
+
+![Sequence registrasi dan login](../diagrams/4-seq-akun.png)
+
+Biometrik dicocokkan oleh HP, jadi data sidik jari atau wajah tidak dikirim ke server. Kalau cocok, aplikasi memakai token yang tersimpan di HP.
+
+## Pengajuan pinjaman
+
+![Sequence pengajuan pinjaman](../diagrams/5-seq-pinjaman.png)
+
+![Flowchart pengecekan pinjaman](../diagrams/6-flow-pinjaman.png)
+
+Satu user hanya bisa punya satu pinjaman berstatus `PROCESSING` atau `ACTIVE`. Aturan ini dicek di backend dan dikunci dengan unique index di database.
+
+## Contoh request dan response
+
+```http
+POST /loans
+{
+  "amount": 6000000,
+  "tenor_month": 6
+}
+
+202 Accepted
+{
+  "id": "loan-001",
+  "status": "PROCESSING"
+}
+```
+
+Kalau masih ada pinjaman:
+
+```http
+409 Conflict
+{
+  "code": "ACTIVE_LOAN_EXISTS",
+  "message": "Anda masih memiliki pinjaman yang belum lunas."
+}
+```

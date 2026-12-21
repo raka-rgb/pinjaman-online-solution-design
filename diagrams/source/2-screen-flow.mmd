@@ -1,0 +1,13 @@
+flowchart TB
+  S1["S1 Login"] -->|Belum punya akun| S2["S2 Registrasi"]
+  S2 --> S3["S3 Upload foto dan KTP"]
+  S3 --> S1
+  S1 -->|Berhasil| S4["S4 Beranda"]
+  S4 --> C{"Ada pinjaman<br/>berjalan?"}
+  C -->|Tidak| S5["S5 Ajukan pinjaman"]
+  C -->|Masih diproses| S7["S7 Status pengajuan"]
+  C -->|Belum lunas| S8["S8 Detail tagihan"]
+  S5 --> S6["S6 Konfirmasi"]
+  S6 -->|Kirim| S7
+  S7 -->|Diterima| S8
+  S7 -->|Ditolak| S4

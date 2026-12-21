@@ -1,0 +1,42 @@
+erDiagram
+  direction LR
+  users ||--o{ loans : ""
+  users ||--o{ notifications : ""
+  loans ||--o{ installments : ""
+  users {
+    uuid id PK
+    varchar full_name
+    varchar nik
+    date birth_date
+    text address
+    varchar email UK
+    varchar phone UK
+    varchar password_hash
+    varchar photo_url
+    varchar ktp_url
+  }
+  loans {
+    uuid id PK
+    uuid user_id FK
+    decimal amount
+    int tenor_month
+    decimal interest_rate
+    decimal total_amount
+    varchar status
+    timestamp created_at
+  }
+  installments {
+    uuid id PK
+    uuid loan_id FK
+    int month_no
+    decimal amount
+    date due_date
+    varchar status
+  }
+  notifications {
+    uuid id PK
+    uuid user_id FK
+    varchar channel
+    text message
+    timestamp sent_at
+  }

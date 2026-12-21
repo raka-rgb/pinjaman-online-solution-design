@@ -1,0 +1,21 @@
+sequenceDiagram
+  actor U as User
+  participant A as Mobile App
+  participant B as Backend
+  participant C as Credit scoring
+  participant N as Email dan SMS
+  U->>A: Pilih nominal dan tenor
+  A->>B: POST /loans
+  B->>B: Cek limit dan pinjaman berjalan
+  B-->>A: 202 PROCESSING
+  B->>C: Minta skor
+  C-->>B: Hasil
+  alt Diterima
+    B->>B: Status ACTIVE, buat cicilan
+    B->>N: Kirim notifikasi
+    N-->>U: Pinjaman diterima
+  else Ditolak
+    B->>B: Status REJECTED
+  end
+  A->>B: GET /loans/{id}
+  B-->>A: Status terbaru

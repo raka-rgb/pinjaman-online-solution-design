@@ -1,0 +1,18 @@
+sequenceDiagram
+  actor U as User
+  participant A as Mobile App
+  participant B as Backend
+  participant D as Database
+  U->>A: Isi data diri, upload foto dan KTP
+  A->>B: POST /register
+  B->>D: Simpan user
+  B-->>A: 201 Created
+  U->>A: Login
+  alt Pakai kata sandi
+    A->>B: POST /login
+  else Pakai biometrik
+    A->>A: HP mencocokkan biometrik
+    A->>B: POST /token/refresh
+  end
+  B-->>A: 200 token
+  A-->>U: Tampilkan Beranda

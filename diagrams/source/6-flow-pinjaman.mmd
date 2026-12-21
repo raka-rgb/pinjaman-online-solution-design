@@ -1,0 +1,9 @@
+flowchart TB
+  A(["POST /loans"]) --> B{"Ada pinjaman<br/>berjalan?"}
+  B -->|Ya| X["409 ACTIVE_LOAN_EXISTS"]
+  B -->|Tidak| C{"Maks Rp12 juta<br/>dan 12 bulan?"}
+  C -->|Tidak| Y["422 LIMIT_EXCEEDED"]
+  C -->|Ya| E["Status PROCESSING"]
+  E --> F{"Skor lolos?"}
+  F -->|Ya| G["Status ACTIVE<br/>kirim email dan SMS"]
+  F -->|Tidak| H["Status REJECTED"]
