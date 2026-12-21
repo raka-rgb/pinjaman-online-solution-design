@@ -1,63 +1,63 @@
 # 4. Detail *Screen Behavior*
 
-## 4.1. S1 Login
+## 4.1. Screen 1 - Login
 
-![S1 Login](../screens/S1-login.png)
+![Screen 1 - Login](../screens/S1-login.png)
 
 - Isi email dan kata sandi. Kalau salah, muncul "Email atau kata sandi salah".
 - Tombol biometrik hanya muncul kalau HP mendukung dan user sudah pernah login di HP itu.
 - Belum punya akun: ke S2.
 
-## 4.2. S2 Registrasi
+## 4.2. Screen 2 - Registrasi
 
-![S2 Registrasi](../screens/S2-registrasi.png)
+![Screen 2 - Registrasi](../screens/S2-registrasi.png)
 
 - Isi nama, NIK, tanggal lahir, alamat, email, nomor telepon, dan kata sandi.
 - Tombol Lanjut aktif setelah semua terisi benar.
 - Kalau email atau nomor telepon sudah terdaftar, muncul ajakan login.
 
-## 4.3. S3 Upload foto dan KTP
+## 4.3. Screen 3 - Upload foto dan KTP
 
-![S3 Upload foto dan KTP](../screens/S3-upload-foto-dan-ktp.png)
+![Screen 3 - Upload foto dan KTP](../screens/S3-upload-foto-dan-ktp.png)
 
 - User mengambil foto diri dan foto KTP lewat kamera, lalu melihat hasilnya sebelum dikirim.
 - Kalau foto buram, user bisa mengulang.
 - Setelah berhasil, kembali ke S1.
 
-## 4.4. S4 Beranda
+## 4.4. Screen 4 - Beranda
 
-![S4 Beranda](../screens/S4-beranda.png)
+![Screen 4 - Beranda](../screens/S4-beranda.png)
 
 - Belum ada pinjaman: tampil tombol Ajukan pinjaman dan contoh cicilan. Ketuk salah satu contoh untuk mengisi form di S5.
 - Masih diproses: tampil kartu status, ketuk untuk ke S7.
 - Belum lunas: tampil sisa utang, tagihan bulan ini, dan jatuh tempo. Ketuk untuk ke S8. Tombol Ajukan pinjaman tidak tampil.
 
-## 4.5. S5 Ajukan pinjaman
+## 4.5. Screen 5 - Ajukan pinjaman
 
-![S5 Ajukan pinjaman](../screens/S5-ajukan-pinjaman.png)
+![Screen 5 - Ajukan pinjaman](../screens/S5-ajukan-pinjaman.png)
 
 - Pilih nominal, maksimal Rp12.000.000. Kalau lebih, muncul pesan di bawah kolom dan tombol Lanjut mati.
 - Pilih tenor 1 sampai 12 bulan dari dropdown. Tiap pilihan menampilkan cicilan per bulannya.
 - Cicilan per bulan langsung terhitung saat nominal atau tenor diubah.
 
-## 4.6. S6 Konfirmasi
+## 4.6. Screen 6 - Konfirmasi
 
-![S6 Konfirmasi](../screens/S6-konfirmasi.png)
+![Screen 6 - Konfirmasi](../screens/S6-konfirmasi.png)
 
 - Tampil nominal, tenor, cicilan per bulan, dan total bayar.
 - Tombol Kirim aktif setelah user menyetujui syarat pinjaman. Setelah ditekan, tombol mati supaya tidak terkirim dua kali.
 
-## 4.7. S7 Status pengajuan
+## 4.7. Screen 7 - Status pengajuan
 
-![S7 Status pengajuan](../screens/S7-status-pengajuan.png)
+![Screen 7 - Status pengajuan](../screens/S7-status-pengajuan.png)
 
 - Diproses: tampil info bahwa pengajuan sedang diperiksa. User boleh menutup aplikasi.
 - Diterima: tampil tombol ke S8.
 - Ditolak: tampil pesan penolakan dan tombol kembali ke Beranda.
 
-## 4.8. S8 Detail tagihan
+## 4.8. Screen 8 - Detail tagihan
 
-![S8 Detail tagihan](../screens/S8-detail-tagihan.png)
+![Screen 8 - Detail tagihan](../screens/S8-detail-tagihan.png)
 
 - Tampil sisa utang dan daftar cicilan per bulan dengan status belum dibayar atau lunas.
 - Kalau semua cicilan lunas, user bisa mengajukan pinjaman lagi dari Beranda.

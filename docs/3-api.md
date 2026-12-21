@@ -1,4 +1,4 @@
-# 3. Detail design API
+# 3. Detail *Design API*
 
 | Method | Endpoint | Fungsi | Layar |
 | --- | --- | --- | --- |
@@ -9,19 +9,25 @@
 | POST | `/loans` | Ajukan pinjaman | S6 |
 | GET | `/loans/{id}` | Status pinjaman dan daftar cicilan | S7, S8 |
 
-## 3.1. Registrasi dan login
+## 3.1. Registrasi dan Login
 
 ![Sequence registrasi dan login](../diagrams/4-seq-akun.png)
 
-Biometrik dicocokkan oleh HP, jadi data sidik jari atau wajah tidak dikirim ke server. Kalau cocok, aplikasi memakai token yang tersimpan di HP.
+***Gambar 4. Sequence*** **Registrasi dan Login**
 
-## 3.2. Pengajuan pinjaman
+Biometrik dicocokkan oleh HP, jadi data sidik jari atau wajah tidak dikirim ke *server*. Kalau cocok, aplikasi memakai *token* yang tersimpan di HP.
 
-Satu user hanya bisa punya satu pinjaman berstatus `PROCESSING` atau `ACTIVE`. Aturan ini dicek di backend dan dikunci dengan unique index di database.
+## 3.2. Pengajuan Pinjaman
+
+Satu user hanya bisa punya satu pinjaman berstatus `PROCESSING` atau `ACTIVE`. Aturan ini dicek di *backend* dan dikunci dengan *unique index* di *database*.
 
 ![Sequence pengajuan pinjaman](../diagrams/5-seq-pinjaman.png)
 
+***Gambar 5. Sequence*** **Pengajuan Pinjaman**
+
 ![Flowchart pengecekan pinjaman](../diagrams/6-flow-pinjaman.png)
+
+***Gambar 6. Flowchart*** **Pengecekan Pinjaman**
 
 ## 3.3. Contoh *Request* dan *Response*
 
@@ -39,7 +45,7 @@ POST /loans
 }
 ```
 
-Kalau masih ada pinjaman:
+Jika masih terdapat pinjaman:
 
 ```http
 409 Conflict
