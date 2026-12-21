@@ -2,7 +2,7 @@
 
 ## 2.1. Screen flow
 
-Di Beranda, user yang pinjamannya masih diproses atau belum lunas tidak bisa membuka form pengajuan.
+Di Beranda, user yang pinjamannya masih dalam proses atau belum lunas tidak dapat membuka form pengajuan.
 
 ![Screen flow](../diagrams/2-screen-flow.png)
 
