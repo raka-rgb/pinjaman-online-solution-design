@@ -8,5 +8,6 @@ Jawaban test Solution Analyst, Rakandamaesa Ammarputra.
 2. [*Screen Flow* dan ERD](docs/2-screen-flow-dan-erd.md)
 3. [Detail *Design API*](docs/3-api.md)
 4. [Detail *Screen Behavior*](docs/4-screen-behavior.md)
+5. [Pengembangan Lanjutan](docs/5-pengembangan-lanjutan.md)
 
 Desain layar ada di folder [screens](screens), dan sumber diagram di [diagrams/source](diagrams/source).

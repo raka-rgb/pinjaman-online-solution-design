@@ -14,7 +14,7 @@
 
 - Isi nama, NIK, tanggal lahir, alamat, email, nomor telepon, dan kata sandi.
 - Tombol Lanjut aktif setelah semua terisi benar.
-- Kalau NIK, email, atau nomor telepon sudah terdaftar, muncul ajakan login.
+- Data dicek saat dikirim di S3. Kalau NIK, email, atau nomor telepon sudah terdaftar, user kembali ke S2 dan muncul ajakan login.
 
 ## 4.3. Screen 3 (S3) - Upload foto dan KTP
 
@@ -38,7 +38,7 @@
 
 - Pilih nominal, maksimal Rp12.000.000. Kalau lebih, muncul pesan di bawah kolom dan tombol Lanjut mati.
 - Pilih tenor 1 sampai 12 bulan dari dropdown. Tiap pilihan menampilkan cicilan per bulannya.
-- Cicilan per bulan langsung terhitung saat nominal atau tenor diubah.
+- Cicilan per bulan langsung terhitung saat nominal atau tenor diubah. Bunganya dari *backend*, dan cicilan dihitung ulang di *backend* saat pengajuan dikirim.
 
 ## 4.6. Screen 6 (S6) - Konfirmasi
 

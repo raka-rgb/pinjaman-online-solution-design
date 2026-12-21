@@ -5,7 +5,7 @@
 | POST | `/register` | Simpan data diri, foto, dan KTP | S2, S3 |
 | POST | `/login` | Login dengan kata sandi | S1 |
 | POST | `/token/refresh` | Login dengan biometrik | S1 |
-| GET | `/home` | Sisa utang dan tagihan bulan ini | S4 |
+| GET | `/home` | Sisa utang, tagihan bulan ini, dan bunga | S4 |
 | POST | `/loans` | Ajukan pinjaman | S6 |
 | GET | `/loans/{id}` | Status pinjaman dan daftar cicilan | S7, S8 |
 
@@ -19,7 +19,7 @@ Biometrik dicocokkan oleh HP, jadi data sidik jari atau wajah tidak dikirim ke *
 
 ## 3.2. Pengajuan Pinjaman
 
-Satu user hanya bisa punya satu pinjaman berstatus `PROCESSING` atau `ACTIVE`. Aturan ini dicek di *backend* dan dikunci dengan *unique index* di *database*.
+Satu user hanya bisa punya satu pinjaman berstatus `PROCESSING` atau `ACTIVE`. Aturan ini dicek di *backend* dan dikunci dengan *unique index* di *database*. Jika *credit scoring* tidak merespons, *backend* mencoba lagi secara berkala dan status tetap `PROCESSING`.
 
 ![Sequence pengajuan pinjaman](../diagrams/5-seq-pinjaman.png)
 
