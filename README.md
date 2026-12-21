@@ -2,7 +2,7 @@
 
 Jawaban test Solution Analyst, Rakandamaesa Ammarputra.
 
-PT. XYZ mau membuat aplikasi pinjaman online. User daftar pakai KTP, mengajukan pinjaman maksimal Rp12.000.000 dengan tenor sampai 1 tahun, lalu memantau sisa utang dan tagihan bulanannya.
+PT. XYZ ingin membuat aplikasi pinjaman online. User daftar pakai KTP, mengajukan pinjaman maksimal Rp12.000.000 dengan tenor sampai 1 tahun, lalu memantau sisa utang dan tagihan bulanannya.
 
 1. [High level architecture](docs/1-arsitektur.md)
 2. [Screen flow dan ERD](docs/2-screen-flow-dan-erd.md)

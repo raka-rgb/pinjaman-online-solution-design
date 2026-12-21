@@ -9,13 +9,13 @@
 | POST | `/loans` | Ajukan pinjaman | S6 |
 | GET | `/loans/{id}` | Status pinjaman dan daftar cicilan | S7, S8 |
 
-## Registrasi dan login
+## 3.1. Registrasi dan login
 
 ![Sequence registrasi dan login](../diagrams/4-seq-akun.png)
 
 Biometrik dicocokkan oleh HP, jadi data sidik jari atau wajah tidak dikirim ke server. Kalau cocok, aplikasi memakai token yang tersimpan di HP.
 
-## Pengajuan pinjaman
+## 3.2. Pengajuan pinjaman
 
 ![Sequence pengajuan pinjaman](../diagrams/5-seq-pinjaman.png)
 
@@ -23,7 +23,7 @@ Biometrik dicocokkan oleh HP, jadi data sidik jari atau wajah tidak dikirim ke s
 
 Satu user hanya bisa punya satu pinjaman berstatus `PROCESSING` atau `ACTIVE`. Aturan ini dicek di backend dan dikunci dengan unique index di database.
 
-## Contoh request dan response
+## 3.3. Contoh request dan response
 
 ```http
 POST /loans
