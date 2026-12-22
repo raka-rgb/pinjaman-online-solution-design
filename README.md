@@ -18,6 +18,12 @@ Aplikasi mobile berkomunikasi dengan backend melalui *API gateway*. *Backend* in
 
 Penilaian pinjaman dan pengiriman pesan menggunakan *third-party*. Foto user dan KTP disimpan di *file storage* pada *server*, sedangkan *database* hanya menyimpan alamat filenya.
 
+Foto KTP dan NIK termasuk data pribadi, jadi aksesnya saya batasi:
+
+- File foto dan KTP tidak bisa dibuka lewat link publik. Aplikasi memintanya ke *backend*, lalu *backend* memberi link sementara yang hanya berlaku beberapa menit.
+- NIK disimpan terenkripsi di *database* dan di aplikasi hanya tampil sebagian.
+- Semua komunikasi dari aplikasi ke *backend* memakai HTTPS.
+
 ## 2. *Screen Flow* dan ERD
 
 ### 2.1. Screen Flow
