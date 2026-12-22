@@ -21,7 +21,7 @@ Penilaian pinjaman dan pengiriman pesan menggunakan *third-party*. Foto user dan
 Foto KTP dan NIK termasuk data pribadi, jadi aksesnya saya batasi:
 
 - File foto dan KTP tidak bisa dibuka lewat link publik, hanya lewat *backend*.
-- NIK disimpan terenkripsi di *database* dan di aplikasi hanya tampil sebagian.
+- NIK disimpan terenkripsi di *database* dan di aplikasi hanya tampil sebagian. Untuk mengecek NIK ganda, *backend* memakai kolom `nik_hash` yang unik.
 - Semua komunikasi dari aplikasi ke *backend* memakai HTTPS.
 
 ## 2. *Screen Flow* dan ERD
