@@ -20,7 +20,7 @@ Penilaian pinjaman dan pengiriman pesan menggunakan *third-party*. Foto user dan
 
 Foto KTP dan NIK termasuk data pribadi, jadi aksesnya saya batasi:
 
-- File foto dan KTP tidak bisa dibuka lewat link publik. Aplikasi memintanya ke *backend*, lalu *backend* memberi link sementara yang hanya berlaku beberapa menit.
+- File foto dan KTP tidak bisa dibuka lewat link publik, hanya lewat *backend*.
 - NIK disimpan terenkripsi di *database* dan di aplikasi hanya tampil sebagian.
 - Semua komunikasi dari aplikasi ke *backend* memakai HTTPS.
 
