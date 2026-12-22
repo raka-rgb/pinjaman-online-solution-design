@@ -1,7 +1,8 @@
 flowchart TB
   S1["S1 Login"] -->|Belum punya akun| S2["S2 Registrasi"]
   S2 --> S3["S3 Upload foto dan KTP"]
-  S3 --> S1
+  S3 -->|Berhasil| S1
+  S3 -->|Data sudah terdaftar| S2
   S1 -->|Berhasil| S4["S4 Beranda"]
   S4 --> C{"Ada pinjaman<br/>berjalan?"}
   C -->|Tidak| S5["S5 Ajukan pinjaman"]
