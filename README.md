@@ -191,7 +191,7 @@ Jika masih terdapat pinjaman:
 
 ## 5. Pengembangan Lanjutan
 
-Tiga hal ini di luar *user story* pada soal, tetapi dibutuhkan kalau aplikasinya dirilis.
+Tiga hal ini di luar *user story* pada soal test *assessment*, tetapi menurut saya dibutuhkan jika aplikasinya ingin dirilis.
 
 ### 5.1. Verifikasi Nomor Telepon dan Email
 
