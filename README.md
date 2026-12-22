@@ -87,6 +87,8 @@ Satu user hanya bisa punya satu pinjaman berstatus `PROCESSING` atau `ACTIVE`. A
 
 Tiga endpoint terakhir membutuhkan `access_token`. Di `/home`, `loan` kosong kalau tidak ada pinjaman yang berjalan.
 
+`GET /loans/{id}` hanya mengembalikan pinjaman milik user yang login. Kalau `id` milik user lain, backend tetap membalas 404, bukan 403, supaya keberadaan pinjaman orang lain tidak ketahuan.
+
 Contoh pengajuan pinjaman:
 
 ```http
