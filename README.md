@@ -74,6 +74,8 @@ Satu user hanya bisa punya satu pinjaman berstatus `PROCESSING` atau `ACTIVE`. A
 
 *Backend* menunggu jawaban *credit scoring* paling lama 10 detik. Kalau tidak ada jawaban, status tetap `PROCESSING` dan *backend* mencoba lagi setiap 5 menit, maksimal 12 kali. Kalau setelah 1 jam masih gagal, pengajuan masuk antrean untuk dicek manual oleh tim operasional. User tidak perlu mengajukan ulang.
 
+Hasil pengajuan dikirim lewat email dan SMS secara terpisah, jadi kalau salah satu gagal, yang lain tetap terkirim. Pesan yang gagal dicoba lagi 3 kali, yaitu setelah 1, 5, dan 15 menit. Selama belum terkirim, `sent_at` di `notifications` tetap kosong. Hasilnya juga selalu bisa dilihat di S7, jadi user tidak bergantung pada SMS.
+
 ![Sequence pengajuan pinjaman](diagrams/5-seq-pinjaman.png)
 
 ***Gambar 5. Sequence*** **Pengajuan Pinjaman**
